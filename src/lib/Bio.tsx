@@ -45,11 +45,12 @@ export const projectLists: ProjectList[] =
     [
       {
         slug: "self-hosted-llm",
-        name: "Self-Hosted LLM & Remote Assistants",
-        description: "• Deployed gpt-oss:20b through Ollama on a headless Ubuntu PC with an NVIDIA RTX 5070 Ti for local model inference.\n• Connected OpenClaw and OpenCode to the model for remote assistant and coding workflows.\n• Made the OpenClaw assistant accessible through a Discord bot backed by the home-hosted model.",
-        tech: ["Ollama", "gpt-oss:20b", "OpenClaw", "OpenCode", "Discord", "Ubuntu Linux", "Self-hosting"],
+        name: "CVPilot: Self-Hosted AI Resume Assistant",
+        description: "• Built a Discord-based resume assistant powered by locally hosted gpt-oss:20b, combining job postings, source resumes, and verified profile records to generate tailored LaTeX/PDF resumes.\n• Implemented SQLite job queues and shared chat/command context with optional compaction and automatic cache eviction.\n• Automated private GitHub workspaces and isolated PDF compilation in Docker, adding measured page-fit refinement, detailed job diagnostics, and reversible commits to main.",
+        tech: ["Python", "SQLite", "Docker", "Ollama", "OpenClaw", "GitHub API", "Ubuntu Linux", "Self-hosting"],
         links: [
-          { label: "Discord Server", href: null },
+          { label: "Source", href: "https://github.com/gurmo06/CVPilot" },
+          { label: "Discord Server", href: "https://discord.gg/tMMPgSbg6V" },
         ],
       },
       {
